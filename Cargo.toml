@@ -1,0 +1,13 @@
+[package]
+name = "aoc2026"
+version = "0.1.0"
+edition = "2024"
+
+# No dependencies to start with. Add crates as needed with `cargo add <crate>`.
+
+# AoC solutions often get slow in part 2; a release build with these settings
+# is a good starting point before reaching for fancier tricks.
+[profile.release]
+lto = "thin"
+codegen-units = 1
+debug = 1

@@ -1,0 +1,3 @@
+[alias]
+new-day = "run --quiet --bin xtask -- new-day"
+fetch-input = "run --quiet --bin xtask -- fetch-input"

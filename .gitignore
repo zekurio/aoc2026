@@ -1,0 +1,14 @@
+# Rust build output
+/target
+
+# direnv / nix
+.direnv/
+result
+result-*
+
+# Secrets (AoC session cookie)
+.env
+
+# Real puzzle inputs stay local. Example inputs (dayNN_sample.txt) are fine to
+# commit, so only the dayNN.txt files are ignored.
+/inputs/day[0-9][0-9].txt
